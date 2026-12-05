@@ -155,7 +155,7 @@
                             Siapkan pembayaran tunai saat pesanan diterima/diambil.
                         @elseif ($order->needsPayment())
                             <a href="{{ route('orders.pay', $order) }}"
-                               class="inline-block rounded-lg bg-brand-accent px-4 py-2 text-sm font-semibold text-white transition hover:bg-orange-600">
+                               class="inline-block rounded-lg bg-brand-accent px-4 py-2 text-sm font-semibold text-white transition hover:bg-orange-700">
                                 Bayar Sekarang (QRIS)
                             </a>
                         @else

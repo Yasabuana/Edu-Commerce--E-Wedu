@@ -210,7 +210,7 @@
 
                 <div class="flex flex-wrap items-center gap-3">
                     <a href="{{ route('products.index') }}"
-                       class="rounded-lg bg-brand-accent px-5 py-3 text-sm font-semibold text-white transition hover:bg-orange-600">
+                       class="rounded-lg bg-brand-accent px-5 py-3 text-sm font-semibold text-white transition hover:bg-orange-700">
                         Jelajahi Katalog
                     </a>
 

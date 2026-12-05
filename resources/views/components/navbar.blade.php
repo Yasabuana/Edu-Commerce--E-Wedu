@@ -54,7 +54,7 @@
                     Masuk
                 </a>
                 <a href="{{ route('register') }}"
-                   class="rounded-md bg-brand-accent px-3 py-2 text-sm font-semibold text-white transition hover:bg-orange-600">
+                   class="rounded-md bg-brand-accent px-3 py-2 text-sm font-semibold text-white transition hover:bg-orange-700">
                     Daftar
                 </a>
             @endauth

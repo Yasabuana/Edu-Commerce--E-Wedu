@@ -19,7 +19,7 @@
     $kelas = match ($variant) {
         'light' => 'bg-white text-brand-primary hover:bg-slate-100',
         'outline' => 'border border-brand-primary text-brand-primary hover:bg-brand-primary/5',
-        default => 'bg-brand-accent text-white hover:bg-orange-600',
+        default => 'bg-brand-accent text-white hover:bg-orange-700',
     };
 @endphp
 

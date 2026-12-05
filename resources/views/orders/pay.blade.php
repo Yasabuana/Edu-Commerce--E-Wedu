@@ -83,7 +83,7 @@
                 @enderror
 
                 <button type="submit"
-                        class="mt-4 w-full rounded-lg bg-brand-accent px-4 py-3 text-sm font-semibold text-white transition hover:bg-orange-600">
+                        class="mt-4 w-full rounded-lg bg-brand-accent px-4 py-3 text-sm font-semibold text-white transition hover:bg-orange-700">
                     Unggah Bukti Pembayaran
                 </button>
             </form>

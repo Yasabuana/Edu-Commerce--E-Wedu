@@ -34,7 +34,7 @@
     </p>
 
     <a href="{{ route('checkout.index') }}"
-       class="mt-4 block w-full rounded-lg bg-brand-accent px-4 py-3 text-sm font-semibold text-white text-center transition hover:bg-orange-600">
+       class="mt-4 block w-full rounded-lg bg-brand-accent px-4 py-3 text-sm font-semibold text-white text-center transition hover:bg-orange-700">
         Lanjut ke checkout
     </a>
 

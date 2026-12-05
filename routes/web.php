@@ -15,44 +15,13 @@ use App\Http\Controllers\Admin\PaymentVerificationController;
 use App\Http\Controllers\Admin\UmkmVerificationController;
 use App\Http\Controllers\Umkm\OrderController as UmkmOrderController;
 use Illuminate\Support\Facades\Route;
+use Illuminate\Support\Facades\Cache;
 
 use Illuminate\Support\Facades\Artisan;
 
-Route::get('/seed-ewedu', function () {
-    try {
-        Artisan::call('db:seed', ['--force' => true]);
-
-        return response()->json([
-            'status' => 'ok',
-            'output' => Artisan::output(),
-        ]);
-    } catch (\Throwable $e) {
-        return response()->json([
-            'status' => 'error',
-            'message' => $e->getMessage(),
-            'line' => $e->getLine(),
-        ], 500);
-    }
-});
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
 
-Route::get('/set-pw-admin-ewedu', function () {
-    $passwordBaru = 'admin123';
-
-    $updated = DB::table('users')
-        ->where('email', 'admin@ewedu.test')
-        ->update([
-            'password' => Hash::make($passwordBaru),
-            'updated_at' => now(),
-        ]);
-
-    return response()->json([
-        'updated_rows' => $updated,
-        'email' => 'admin@ewedu.test',
-        'password' => $passwordBaru,
-    ]);
-});
 
 /*
 |--------------------------------------------------------------------------

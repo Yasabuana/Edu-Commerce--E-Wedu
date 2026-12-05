@@ -11,7 +11,7 @@
                        ['label' => 'Mitra UMKM'],
                    ]">
         <a href="{{ route('umkm.register') }}"
-           class="inline-flex items-center gap-2 rounded-lg bg-brand-accent px-4 py-2 text-sm font-semibold text-white transition hover:bg-orange-600">
+           class="inline-flex items-center gap-2 rounded-lg bg-brand-accent px-4 py-2 text-sm font-semibold text-white transition hover:bg-orange-700">
             <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
             </svg>
@@ -66,7 +66,7 @@
 
                 <div class="flex flex-wrap items-center gap-3">
                     <a href="{{ route('register') }}"
-                       class="rounded-lg bg-brand-accent px-5 py-3 text-sm font-semibold text-white transition hover:bg-orange-600">
+                       class="rounded-lg bg-brand-accent px-5 py-3 text-sm font-semibold text-white transition hover:bg-orange-700">
                         Daftar Mitra UMKM
                     </a>
                     <a href="{{ route('articles.index') }}"
